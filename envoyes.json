@@ -160,5 +160,11 @@
     "date": "2026-12-12T20:04+01:00",
     "publish_id": "p_inbox_url~v2.7718495523124168726",
     "statut": "SEND_TO_USER_INBOX"
+  },
+  {
+    "dossier": "24-boite-biscuits",
+    "date": "2026-12-12T20:05+01:00",
+    "publish_id": "p_inbox_url~v2.7718495655212091414",
+    "statut": "SEND_TO_USER_INBOX"
   }
 ]
