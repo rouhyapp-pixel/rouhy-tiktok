@@ -172,5 +172,11 @@
     "date": "2026-12-12T20:05+01:00",
     "publish_id": "p_inbox_url~v2.7718495802548652054",
     "statut": "SEND_TO_USER_INBOX"
+  },
+  {
+    "dossier": "26-voile-train",
+    "date": "2026-12-12T20:06+01:00",
+    "publish_id": "p_inbox_url~v2.7718495915706976278",
+    "statut": "SEND_TO_USER_INBOX"
   }
 ]
