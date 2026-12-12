@@ -178,5 +178,11 @@
     "date": "2026-12-12T20:06+01:00",
     "publish_id": "p_inbox_url~v2.7718495915706976278",
     "statut": "SEND_TO_USER_INBOX"
+  },
+  {
+    "dossier": "27-fac-medecine",
+    "date": "2026-12-12T20:06+01:00",
+    "publish_id": "p_inbox_url~v2.7718495988406831126",
+    "statut": "SEND_TO_USER_INBOX"
   }
 ]
