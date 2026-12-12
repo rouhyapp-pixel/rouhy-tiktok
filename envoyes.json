@@ -148,5 +148,11 @@
     "date": "2026-12-12T19:33+01:00",
     "publish_id": "p_inbox_url~v2.7718487310181992470",
     "statut": "SEND_TO_USER_INBOX"
+  },
+  {
+    "dossier": "22-habitude-nuit",
+    "date": "2026-12-12T20:04+01:00",
+    "publish_id": "p_inbox_url~v2.7718495366371182614",
+    "statut": "SEND_TO_USER_INBOX"
   }
 ]
